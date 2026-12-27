@@ -1,0 +1,55 @@
+name: Family history contribution
+description: Share a historical source, correction, research lead or removal request.
+title: "[Archive] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public immediately.** Only include historical material about deceased people. Omit living people's names and personal details, contact information, private documents, identification numbers and DNA results. For removal requests, give only the page link and a short reason without repeating the information.
+  - type: dropdown
+    id: branch
+    attributes:
+      label: Family branch
+      multiple: true
+      options:
+        - Boyce
+        - Towne or Mealus
+        - Ryan or Deno
+        - Reinhart or Bradley
+        - Karam
+        - Other or unsure
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of contribution
+      options:
+        - Historical record
+        - Correction
+        - New lead or family recollection
+        - Link or website problem
+        - Removal request
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Finding or requested change
+      description: Give the affected page, name as recorded, date, place and what you propose. Keep uncertainty visible.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source or basis
+      description: Cite a public link or repository, item title, date and page or image number. For family memories, identify the information as recollection. For a site problem or removal, give only the archive page link.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public submission
+      options:
+        - label: I have omitted living people's details and private or restricted material. I understand this issue is public and changes to the site require review.
+          required: true
